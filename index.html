@@ -130,6 +130,28 @@
     .project p { font-size: 14px; color: #666; margin-bottom: 6px; }
     .project .stack { font-size: 13px; color: #bbb; }
 
+    .project .links {
+      margin-top: 8px;
+      display: flex;
+      gap: 16px;
+    }
+
+    .project .links a {
+      font-size: 13px;
+      color: #444;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .featured {
+      border: 1px solid #eee;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 36px;
+    }
+
+    .featured .project-meta { color: #999; }
+
     /* SKILLS */
     .skill-row {
       display: flex;
@@ -331,6 +353,18 @@
 
 <!-- PROJECTS -->
 <div id="projects" class="page">
+
+  <div class="featured">
+    <p class="project-meta">Eigenes Projekt · Sommer 2026</p>
+    <h3>Workout Tracker</h3>
+    <p>Vollständige REST API zum Erfassen und Auswerten von Trainingseinheiten, selbstständig entwickelt und live deployed. Beinhaltet Benutzer-Login mit JWT-Authentifizierung, verschlüsselte Passwörter, sowie eine automatische Auswertung des Trainingsfortschritts (Trainingsfrequenz, vernachlässigte Übungen, Gewichtssteigerung, Trainingsstreak).</p>
+    <p class="stack">Node.js · Express · PostgreSQL · JWT · bcrypt</p>
+    <div class="links">
+      <a href="https://workout-tracker-9hpe.onrender.com" target="_blank">Live-Demo</a>
+      <a href="https://github.com/Alex7523/Workout-Tracker" target="_blank">Quellcode</a>
+    </div>
+  </div>
+
   <div class="project">
     <p class="project-meta">Schulprojekt</p>
     <h3>TODO-App</h3>
@@ -352,7 +386,6 @@
     <p class="stack">Java</p>
   </div>
 
-  <p style="color:#ccc; font-size:14px; margin-top:12px;">Eigenes Projekt folgt...</p>
 </div>
 
 <!-- SKILLS -->
@@ -361,17 +394,19 @@
 
   <div class="skill-row">HTML / CSS <span>gut</span></div>
   <div class="skill-row">Java <span>gut</span></div>
-  <div class="skill-row">JavaScript <span>mittel</span></div>
+  <div class="skill-row">JavaScript <span>gut</span></div>
   <div class="skill-row">PHP <span>mittel</span></div>
   <div class="skill-row">Python <span>mittel</span></div>
-  <div class="skill-row">SQL <span>grundkenntnisse</span></div>
+  <div class="skill-row">SQL <span>mittel</span></div>
   <div class="skill-row">C++ <span>grundkenntnisse</span></div>
 
   <h2>Weitere</h2>
 
+  <div class="skill-row">REST APIs / Backend-Entwicklung <span>gut</span></div>
   <div class="skill-row">IT-Sicherheit / Datenschutz <span>gut</span></div>
   <div class="skill-row">Scrum / Projektmanagement <span>gut</span></div>
   <div class="skill-row">Datenbankdesign <span>mittel</span></div>
+  <div class="skill-row">Deployment (Git, Cloud-Hosting) <span>mittel</span></div>
   <div class="skill-row">Netzwerk / Infrastruktur <span>grundkenntnisse</span></div>
 
   <h2>Sprachen</h2>
